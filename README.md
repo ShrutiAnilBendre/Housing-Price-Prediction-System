@@ -1,2 +1,2 @@
 # Housing-Price-Prediction-System
-A Machine Learning-based Housing Price Prediction System that predicts house prices using features such as location, area, bedrooms, and bathrooms. Built with Python, Pandas, NumPy, and Scikit-learn, it uses regression algorithms to analyze housing data, evaluate model performance, and generate price predictions.
+HomeValue is a Machine Learning-based House Price Prediction system developed using Python, Flask, and Scikit-learn. It analyzes 13 housing and neighbourhood features to estimate property values. The project includes model training, performance comparison, and an interactive web interface, with Gradient Boosting selected as the best-performing model.
